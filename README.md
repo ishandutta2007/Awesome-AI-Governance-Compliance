@@ -152,8 +152,11 @@ A curated list of the best open-source AI governance & compliance software, AI r
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global AI governance market is estimated at **$418M–$492M in 2026** (with broader Responsible AI and GRC overlays reaching **$2.6B–$3.8B+**), growing at a **25%–36%+ CAGR** driven by mandatory frameworks like the EU AI Act and NIST AI RMF. The sector is **moderately fragmented**, characterized by agile specialized startups competing alongside hyperscalers and established GRC vendors that are gradually driving consolidation.
 
-* [Credo AI](https://credo.ai) - Comprehensive enterprise AI governance platform automating risk assessments, EU AI Act and NIST AI RMF compliance, vendor oversight, and policy packs.
-
-* [Holistic AI](https://holisticai.com) - Enterprise AI governance, risk, and compliance platform offering automated model auditing, bias/robustness testing, and global regulatory tracking.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Est. Revenue / Funding) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Holistic AI](https://holisticai.com) | Enterprise AI governance, risk, and compliance platform offering automated model auditing, bias/robustness testing, and global regulatory tracking. | Custom enterprise quote (scoped by org size & AI systems; via sales) | No public self-serve free tier; pilot/demo evaluations arranged via sales | ~$8M–$13M est. ARR |
+| [Credo AI](https://credo.ai) | Comprehensive enterprise AI governance platform automating risk assessments, EU AI Act and NIST AI RMF compliance, vendor oversight, and policy packs. | Custom enterprise quote (scoped by number of AI use cases/models; via sales) | No public self-serve free tier or free trial; demo via sales | ~$3.7M–$7.9M est. revenue ($41.3M total funding) |
