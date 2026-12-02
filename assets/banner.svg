@@ -1,0 +1,84 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Orbs (Background Layer) -->
+  <circle cx="220" cy="140" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="140;180;140" dur="12s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="960" cy="180" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="960;900;960" dur="11s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="180;130;180" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Data Flow / Governance Pulse Lines (Background Layer) -->
+  <path d="M 0 260 Q 300 220 600 260 T 1200 250" stroke="url(#accentGrad)" stroke-width="1.5" stroke-opacity="0.35" fill="none" stroke-dasharray="8 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="4s" repeatCount="indefinite" />
+  </path>
+  <path d="M 0 70 Q 350 110 700 65 T 1200 80" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.25" fill="none" stroke-dasharray="6 10">
+    <animate attributeName="stroke-dashoffset" from="0" to="64" dur="5s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Foreground Text Container (Always on top, clear contrast) -->
+  <g id="foreground-content">
+    <!-- Top Pill -->
+    <rect x="445" y="42" width="310" height="28" rx="14" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1" />
+    <circle cx="465" cy="56" r="4" fill="#38BDF8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <text x="605" y="60" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#E0F2FE" text-anchor="middle" letter-spacing="1.2">
+      CURATED OPEN-SOURCE &amp; ENTERPRISE LIST
+    </text>
+
+    <!-- Main Title -->
+    <text x="600" y="135" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.5">
+      Awesome AI Governance &amp; Compliance
+    </text>
+
+    <!-- Subtitle -->
+    <text x="600" y="178" font-family="system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#CBD5E1" text-anchor="middle">
+      Risk Management • LLM Guardrails • Explainability (XAI) • Red-Teaming • EU AI Act &amp; NIST AI RMF
+    </text>
+
+    <!-- Bottom Feature Pills -->
+    <g transform="translate(260, 215)">
+      <rect x="0" y="0" width="150" height="32" rx="16" fill="#0F172A" fill-opacity="0.85" stroke="#475569" stroke-width="1" />
+      <text x="75" y="21" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#38BDF8" text-anchor="middle">🛡️ LLM Guardrails</text>
+
+      <rect x="170" y="0" width="160" height="32" rx="16" fill="#0F172A" fill-opacity="0.85" stroke="#475569" stroke-width="1" />
+      <text x="250" y="21" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#818CF8" text-anchor="middle">⚖️ Fairness &amp; XAI</text>
+
+      <rect x="350" y="0" width="155" height="32" rx="16" fill="#0F172A" fill-opacity="0.85" stroke="#475569" stroke-width="1" />
+      <text x="427" y="21" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#C084FC" text-anchor="middle">🎯 Red-Teaming</text>
+
+      <rect x="525" y="0" width="165" height="32" rx="16" fill="#0F172A" fill-opacity="0.85" stroke="#475569" stroke-width="1" />
+      <text x="607" y="21" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600" fill="#34D399" text-anchor="middle">📜 Policy-as-Code</text>
+    </g>
+  </g>
+</svg>
